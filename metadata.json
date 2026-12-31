@@ -1,6 +1,0 @@
-{
-  "name": "GoogleAIStudio Appmaker",
-  "description": "Cross-platform, self-contained ZIP-to-Desktop app builder that converts exported Google AI Studio projects into portable .exe, .dmg, and .AppImage packages.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
