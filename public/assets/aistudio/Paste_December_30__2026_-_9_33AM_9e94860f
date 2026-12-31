@@ -1,0 +1,488 @@
+Build Output Log
+486 lines
+Created isolated workspace: googleaistudio-appmaker-AIDq8K
+Extracted 76 project file(s) with path-traversal protection enabled.
+Detected framework: Tauri v2 (Rust Desktop) (output: dist/)
+Updated src-tauri/tauri.conf.json for Tauri v2 targets (dmg).
+Preserved native src-tauri/ Rust project (Electron wrapper not injected).
+Converted custom icon (PNG 1024×1024px → 512×512px PNG).
+Generated Tauri src-tauri/icons/ bundle (.ico, .icns, 32/128/256/512 PNG).
+Writing Tauri v2 workspace to disk for native compilation...
+$ npm install --include=dev
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: vite@8.4.6
+npm error Found: esbuild@0.25.12
+npm error node_modules/esbuild
+npm error dev esbuild@"^0.25.0" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.6
+npm error node_modules/vite
+npm error vite@"^8.3.0" from the root project
+npm error peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+npm error node_modules/@tailwindcss/vite
+npm error @tailwindcss/vite@"^4.3.3" from the root project
+npm error 1 more (@vitejs/plugin-react)
+npm error
+npm error Conflicting peer dependency: esbuild@0.28.2
+npm error node_modules/esbuild
+npm error peerOptional esbuild@"^0.27.0 || ^0.28.0" from vite@8.4.6
+npm error node_modules/vite
+npm error vite@"^8.3.0" from the root project
+npm error peer vite@"^5.2.0 || ^6 || ^7 || ^8" from @tailwindcss/vite@4.3.5
+npm error node_modules/@tailwindcss/vite
+npm error @tailwindcss/vite@"^4.3.3" from the root project
+npm error 1 more (@vitejs/plugin-react)
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /Users/misterchaunce/.npm/_logs/2026-12-30T14_29_34_987Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /Users/misterchaunce/.npm/_logs/2026-12-30T14_29_34_987Z-debug-0.log
+npm install failed; retrying with --legacy-peer-deps...
+added 108 packages in 4s
+Found sidecar builder script scripts/build-sidecars.sh; executing before Tauri build...
+$ bash scripts/build-sidecars.sh
+==> Building GhostDAW.AI sidecars for target: aarch64-apple-darwin
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pip in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (26.0.1)
+Requirement already satisfied: pyinstaller in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (6.22.3)
+Requirement already satisfied: altgraph in /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/site-packages (from pyinstaller) (0.17.2)
+Requirement already satisfied: importlib-metadata>=4.6 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pyinstaller) (8.7.1)
+Requirement already satisfied: macholib>=1.8 in /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/site-packages (from pyinstaller) (1.15.2)
+Requirement already satisfied: packaging>=22.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pyinstaller) (26.3)
+Requirement already satisfied: pyinstaller-hooks-contrib>=2026.7 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pyinstaller) (2026.11)
+Requirement already satisfied: setuptools>=42.0.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pyinstaller) (82.0.1)
+Requirement already satisfied: zipp>=3.20 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from importlib-metadata>=4.6->pyinstaller) (3.23.1)
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: fastapi<1.0.0,>=0.115.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (0.128.8)
+Requirement already satisfied: uvicorn<1.0.0,>=0.30.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (0.39.0)
+Requirement already satisfied: pydantic<3.0.0,>=2.7.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 4)) (2.13.5)
+Requirement already satisfied: python-dotenv<2.0.0,>=1.0.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 5)) (1.2.1)
+Requirement already satisfied: python-multipart<1.0.0,>=0.0.9 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 6)) (0.0.20)
+Requirement already satisfied: aiofiles<25.0.0,>=23.2.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 7)) (24.1.0)
+Requirement already satisfied: numpy<3.0.0,>=1.26.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 10)) (2.0.2)
+Requirement already satisfied: scipy<2.0.0,>=1.12.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 11)) (1.13.1)
+Requirement already satisfied: soundfile<1.0.0,>=0.12.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 12)) (0.13.1)
+Requirement already satisfied: hatchling>=1.25.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (1.27.0)
+Requirement already satisfied: editables>=0.5 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 16)) (0.6)
+Requirement already satisfied: setuptools>=69.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 17)) (82.0.1)
+Requirement already satisfied: wheel>=0.43.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from -r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 18)) (0.48.0)
+Requirement already satisfied: starlette<1.0.0,>=0.40.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (0.49.3)
+Requirement already satisfied: typing-extensions>=4.8.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (0.4.2)
+Requirement already satisfied: annotated-doc>=0.0.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (0.0.5)
+Requirement already satisfied: click>=7.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn<1.0.0,>=0.30.0->uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (8.1.8)
+Requirement already satisfied: h11>=0.8 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn<1.0.0,>=0.30.0->uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pydantic<3.0.0,>=2.7.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 4)) (0.7.0)
+Requirement already satisfied: pydantic-core==2.46.5 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from pydantic<3.0.0,>=2.7.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 4)) (2.46.5)
+Requirement already satisfied: cffi>=1.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from soundfile<1.0.0,>=0.12.1->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 12)) (2.0.0)
+Requirement already satisfied: anyio<5,>=3.6.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from starlette<1.0.0,>=0.40.0->fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (4.12.1)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (1.3.2)
+Requirement already satisfied: idna>=2.8 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi<1.0.0,>=0.115.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 2)) (3.20)
+Requirement already satisfied: httptools>=0.6.3 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (0.9.0)
+Requirement already satisfied: pyyaml>=5.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (6.0.3)
+Requirement already satisfied: uvloop>=0.15.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (0.24.0)
+Requirement already satisfied: watchfiles>=0.13 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (1.1.1)
+Requirement already satisfied: websockets>=10.4 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from uvicorn[standard]<1.0.0,>=0.30.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 3)) (15.0.1)
+Requirement already satisfied: packaging>=24.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from hatchling>=1.25.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (26.3)
+Requirement already satisfied: pathspec>=0.10.1 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from hatchling>=1.25.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (1.1.1)
+Requirement already satisfied: pluggy>=1.0.0 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from hatchling>=1.25.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (1.6.0)
+Requirement already satisfied: tomli>=1.2.2 in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from hatchling>=1.25.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (2.5.0)
+Requirement already satisfied: trove-classifiers in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from hatchling>=1.25.0->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 15)) (2026.9.21.13)
+Requirement already satisfied: pycparser in /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages (from cffi>=1.0->soundfile<1.0.0,>=0.12.1->-r /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/requirements.txt (line 12)) (2.23)
+==> Running PyInstaller for ghostdaw-backend...
+46 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+46 INFO: Python: 3.9.6
+54 INFO: Platform: macOS-27.3.1-arm64-arm-64bit
+54 INFO: Python environment: /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9
+57 INFO: Removing temporary files and cleaning cache in /Users/misterchaunce/Library/Application Support/pyinstaller
+106 INFO: Module search paths (PYTHONPATH):
+['/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend',
+'/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python39.zip',
+'/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9',
+'/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload',
+'/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages',
+'/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/site-packages',
+'/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw']
+268 INFO: checking Analysis
+268 INFO: Building Analysis because Analysis-00.toc is non existent
+268 INFO: Looking for Python shared library...
+272 INFO: Using Python shared library: /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Python3
+272 INFO: Running Analysis Analysis-00.toc
+272 INFO: Target bytecode optimization level: 1
+272 INFO: Initializing module dependency graph...
+272 INFO: Initializing module graph hook caches...
+281 INFO: Analyzing modules for base_library.zip ...
+584 INFO: Processing standard module hook 'hook-encodings.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+800 INFO: Processing standard module hook 'hook-math.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+1194 INFO: Processing standard module hook 'hook-pickle.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+1601 INFO: Processing standard module hook 'hook-heapq.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+1773 INFO: Caching module dependency graph...
+1804 INFO: Analyzing /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/sidecar_entry.py
+1808 INFO: Processing standard module hook 'hook-uvicorn.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+2048 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2130 INFO: Processing standard module hook 'hook-xml.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2333 INFO: Processing standard module hook 'hook-_ctypes.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2618 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+2619 INFO: SetuptoolsInfo: initializing cached setuptools info...
+2908 INFO: Processing standard module hook 'hook-difflib.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2929 INFO: Processing standard module hook 'hook-platform.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2977 INFO: Processing standard module hook 'hook-webbrowser.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+2988 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+3000 INFO: Processing standard module hook 'hook-importlib_metadata.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+3010 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+3267 INFO: Processing standard module hook 'hook-websockets.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+3628 INFO: Processing standard module hook 'hook-anyio.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+4124 INFO: Processing standard module hook 'hook-pydantic.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+4488 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+4500 INFO: Processing standard module hook 'hook-sysconfig.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+4508 INFO: Processing standard module hook 'hook-_osx_support.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+5241 INFO: Processing standard module hook 'hook-numpy.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+6433 INFO: Processing standard module hook 'hook-soundfile.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+6450 INFO: Processing standard module hook 'hook-scipy.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+6764 INFO: Processing standard module hook 'hook-pycparser.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+7018 INFO: Processing standard module hook 'hook-setuptools.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+7024 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7024 INFO: Processing pre-find-module-path hook 'hook-distutils.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_find_module_path'
+7161 INFO: Processing standard module hook 'hook-distutils.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+7174 INFO: Processing standard module hook 'hook-distutils.util.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+7202 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7340 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7340 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+7346 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+7347 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7351 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7351 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+7397 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7397 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+7596 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+7919 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/pre_safe_import_module'
+8045 INFO: Processing standard module hook 'hook-scipy.linalg.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+8477 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+8513 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+8565 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+8737 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+9778 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+10401 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+10581 INFO: Processing standard module hook 'hook-sqlite3.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks'
+10767 INFO: Analyzing hidden import 'uvicorn.loops'
+10768 INFO: Analyzing hidden import 'uvicorn.loops.auto'
+10772 INFO: Processing standard module hook 'hook-uvloop.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+10912 INFO: Analyzing hidden import 'uvicorn.protocols.http.auto'
+10913 INFO: Analyzing hidden import 'uvicorn.protocols.websockets.auto'
+10914 INFO: Analyzing hidden import 'uvicorn.lifespan'
+10914 INFO: Analyzing hidden import 'uvicorn.lifespan.on'
+10917 INFO: Processing module hooks (post-graph stage)...
+11482 INFO: Performing binary vs. data reclassification (11 entries)
+11487 INFO: Looking for ctypes DLLs
+11517 INFO: Analyzing run-time hooks ...
+11522 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/rthooks'
+11524 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/rthooks'
+11525 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/rthooks'
+11527 INFO: Including run-time hook 'pyi_rth_setuptools.py' from '/Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/hooks/rthooks'
+11542 INFO: Creating base_library.zip...
+11638 INFO: Looking for dynamic libraries
+11985 INFO: Warnings written to /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/build/ghostdaw-backend/warn-ghostdaw-backend.txt
+12050 INFO: Graph cross-reference written to /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/build/ghostdaw-backend/xref-ghostdaw-backend.html
+12194 INFO: checking PYZ
+12194 INFO: Building PYZ because PYZ-00.toc is non existent
+12194 INFO: Building PYZ (ZlibArchive) /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/build/ghostdaw-backend/PYZ-00.pyz
+14642 INFO: Building PYZ (ZlibArchive) /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/build/ghostdaw-backend/PYZ-00.pyz completed successfully.
+14667 INFO: EXE target arch: arm64
+14667 INFO: Code signing identity: None
+14673 INFO: checking PKG
+14673 INFO: Building PKG because PKG-00.toc is non existent
+14673 INFO: Building PKG (CArchive) ghostdaw-backend.pkg
+24866 INFO: Building PKG (CArchive) ghostdaw-backend.pkg completed successfully.
+24870 INFO: Bootloader /Users/misterchaunce/Library/Python/3.9/lib/python/site-packages/PyInstaller/bootloader/Darwin-64bit/runw
+24870 INFO: checking EXE
+24870 INFO: Building EXE because EXE-00.toc is non existent
+24870 INFO: Building EXE from EXE-00.toc
+24871 INFO: Copying bootloader EXE to /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/dist/ghostdaw-backend
+24872 INFO: Converting EXE to target arch (arm64)
+24891 INFO: Removing signature(s) from EXE
+24907 INFO: Modifying Mach-O image UUID(s) in EXE
+24968 INFO: Appending PKG archive to EXE
+24981 INFO: Fixing EXE headers for code signing
+24984 INFO: Re-signing the EXE
+25039 INFO: Building EXE from EXE-00.toc completed successfully.
+25044 INFO: Build complete! The results are available in: /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/local-ai-daw/backend/dist
+==> Downloading static FFmpeg from https://ffmpeg.martin-riedl.de/redirect/latest/macos/arm64/release/ffmpeg.zip...
+==> Downloading Git LFS v3.5.1...
+==> Staged sidecars in /var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/binaries:
+total 225896
+-rw-r--r--@ 1 misterchaunce staff 779B Dec 30 09:29 README.md
+-rwxr-xr-x@ 1 misterchaunce staff 64M Dec 30 09:30 ffmpeg-aarch64-apple-darwin
+-rwxr-xr-x@ 1 misterchaunce staff 35M Dec 30 09:30 ghostdaw-backend-aarch64-apple-darwin
+-rwxr-xr-x@ 1 misterchaunce staff 12M Dec 30 09:30 git-lfs-aarch64-apple-darwin
+Verified Tauri sidecar binaries for aarch64-apple-darwin.
+$ tauri build --bundles dmg
+Info Looking up installed tauri packages to check mismatched versions...
+Running beforeBuildCommand `npm run build`
+> ghostdaw-ai@0.0.0 build
+> vite build
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+- `__dirname` (vite.config.ts:15:25). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2616 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html 1.09 kB │ gzip: 0.60 kB
+dist/assets/index-BpHuULSJ.css 50.45 kB │ gzip: 9.47 kB
+dist/assets/index-Cryzt0DI.js 716.87 kB │ gzip: 197.39 kB
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 653ms
+Updating crates.io index
+Locking 401 packages to highest compatible versions
+Adding target-lexicon v0.13.5 (available: v0.13.6)
+Compiling proc-macro2 v1.0.113
+Compiling quote v1.0.47
+Compiling unicode-ident v1.0.27
+Compiling libc v0.2.192
+Compiling serde_core v1.0.230
+Compiling icu_properties_data v2.4.0
+Compiling icu_normalizer_data v2.4.0
+Compiling zmij v1.0.23
+Compiling siphasher v1.0.6
+Compiling stable_deref_trait v1.2.1
+Compiling memchr v2.8.4
+Compiling fastrand v2.5.0
+Compiling cfg-if v1.0.5
+Compiling phf_shared v0.14.0
+Compiling smallvec v1.16.7
+Compiling serde v1.0.230
+Compiling phf_generator v0.14.0
+Compiling find-msvc-tools v0.1.18
+Compiling shlex v2.0.1
+Compiling itoa v1.0.19
+Compiling thiserror v2.0.27
+Compiling typeid v1.0.3
+Compiling cc v1.16.0
+Compiling syn v3.0.12
+Compiling syn v2.0.119
+Compiling time-core v0.1.9
+Compiling num-conv v0.2.2
+Compiling ident_case v1.0.1
+Compiling bitflags v2.13.3
+Compiling serde_json v1.0.157
+Compiling writeable v0.6.4
+Compiling litemap v0.8.3
+Compiling strsim v0.11.1
+Compiling utf_types v1.0.0
+Compiling erased-serde v0.4.12
+Compiling utf8_iter v1.1.0
+Compiling parking_lot_core v0.9.12
+Compiling anyhow v1.0.105
+Compiling scopeguard v1.2.0
+Compiling new_debug_unreachable v1.0.6
+Compiling lock_api v0.4.14
+Compiling string_cache_codegen v0.11.2
+Compiling phf_codegen v0.14.0
+Compiling precomputed-hash v0.1.1
+Compiling getrandom v0.4.4
+Compiling parking_lot v0.12.5
+Compiling semver v1.0.28
+Compiling objc2-exception-helper v0.1.1
+Compiling web_atoms v0.3.0
+Compiling winnow v1.0.5
+Compiling string_cache v0.11.0
+Compiling toml_datetime v1.1.3+spec-1.1.0
+Compiling serde_spanned v1.1.3
+Compiling toml_parser v1.1.7+spec-1.1.0
+Compiling log v0.4.35
+Compiling percent-encoding v2.3.2
+Compiling dtoa v1.0.11
+Compiling toml_writer v1.2.0+spec-1.1.0
+Compiling objc2 v0.6.5
+Compiling autocfg v1.5.2
+Compiling dtoa-short v0.3.5
+Compiling toml v1.2.3+spec-1.1.0
+Compiling form_urlencoded v1.2.3
+Compiling uuid v1.30.0
+Compiling tendril v0.5.1
+Compiling indexmap v1.9.3
+Compiling aho-corasick v1.1.5
+Compiling camino v1.2.6
+Compiling synstructure v0.14.0
+Compiling darling_core v0.24.1
+Compiling alloc-no-stdlib v3.0.0
+Compiling regex-syntax v0.8.12
+Compiling objc2-encode v4.1.0
+Compiling alloc-stdlib v0.3.0
+Compiling serde_derive_internals v0.29.1
+Compiling servo_arc v0.5.0
+Compiling phf_macros v0.14.0
+Compiling derive_more-impl v2.1.1
+Compiling bit-vec v0.10.2
+Compiling zerofrom-derive v0.1.8
+Compiling yoke-derive v0.8.4
+Compiling zerovec-derive v0.11.7
+Compiling displaydoc v0.2.7
+Compiling serde_derive v1.0.230
+Compiling thiserror-impl v2.0.27
+Compiling phf v0.14.0
+Compiling cssparser-macros v0.7.1
+Compiling zerofrom v0.1.8
+Compiling yoke v0.8.4
+Compiling derive_more v2.1.1
+Compiling cssparser v0.38.0
+Compiling regex-automata v0.4.19
+Compiling web-time v1.1.0
+Compiling zerovec v0.11.9
+Compiling zerotrie v0.2.5
+Compiling darling_macro v0.24.1
+Compiling hashbrown v0.12.3
+Compiling darling v0.24.1
+Compiling markup5ever v0.40.0
+Compiling serde_with_macros v3.25.0
+Compiling tinystr v0.8.5
+Compiling potential_utf v0.1.6
+Compiling icu_locale_core v2.4.0
+Compiling icu_collections v2.4.0
+Compiling hashbrown v0.17.2
+Compiling schemars v0.8.22
+Compiling fnv v1.0.7
+Compiling rustc-hash v2.1.5
+Compiling powerfmt v0.2.1
+Compiling deranged v0.5.9
+Compiling equivalent v1.0.3
+Compiling selectors v0.41.0
+Compiling cfb v0.14.0
+Compiling indexmap v2.15.0
+Compiling html5ever v0.40.1
+Compiling icu_provider v2.4.0
+Compiling schemars_derive v0.8.22
+Compiling time v0.3.55
+Compiling icu_properties v2.4.0
+Compiling icu_normalizer v2.4.0
+Compiling regex v1.13.2
+Compiling bit-set v0.11.1
+Compiling swift-rs v1.0.9
+Compiling jsonptr v0.8.2
+Compiling brotli-decompressor v6.4.2
+Compiling idna_adapter v1.2.2
+Compiling cargo-platform v0.3.5
+Compiling quick-xml v0.43.0
+Compiling tauri-utils v2.11.1
+Compiling idna v1.1.0
+Compiling base64 v0.21.7
+Compiling dunce v1.0.5
+Compiling base64 v0.23.1
+Compiling same-file v1.0.6
+Compiling bytes v1.12.2
+Compiling foldhash v0.2.0
+Compiling url v2.5.9
+Compiling dyn-clone v1.0.20
+Compiling dom_query v0.30.1
+Compiling walkdir v2.5.1
+Compiling brotli v9.1.6
+Compiling plist v1.11.1
+Compiling http v1.6.0
+Compiling urlpattern v0.6.0
+Compiling cargo_metadata v0.23.1
+Compiling json-patch v5.0.0
+Compiling serde-untagged v0.1.9
+Compiling infer v0.22.0
+Compiling serde_with v3.25.0
+Compiling ctor v1.0.15
+Compiling glob v0.3.4
+Compiling objc2-core-foundation v0.3.2
+Compiling block2 v0.6.2
+Compiling crc32fast v1.5.6
+Compiling simd-adler32 v0.3.10
+Compiling objc2-foundation v0.3.2
+Compiling time-macros v0.2.32
+Compiling adler2 v2.0.1
+Compiling typenum v1.20.1
+Compiling heck v0.5.0
+Compiling hybrid-array v0.4.16
+Compiling objc2-uniform-type-identifiers v0.3.2
+Compiling objc2-quartz-core v0.3.2
+Compiling raw-window-handle v0.6.2
+Compiling version_check v0.9.5
+Compiling crossbeam-utils v0.8.23
+Compiling cookie v0.18.4
+Compiling objc2-app-kit v0.3.2
+Compiling miniz_oxide v0.9.1
+Compiling dpi v0.1.2
+Compiling cpufeatures v0.3.2
+Compiling tauri-plugin v2.8.1
+Compiling flate2 v1.2.0
+Compiling crypto-common v0.2.2
+Compiling block-buffer v0.12.3
+Compiling miniz_oxide v0.8.9
+Compiling fdeflate v0.3.7
+Compiling dispatch2 v0.3.1
+Compiling option-ext v0.2.0
+Compiling const-oid v0.10.3
+Compiling digest v0.11.3
+Compiling dirs-sys v0.5.0
+Compiling objc2-web-kit v0.3.2
+Compiling png v0.18.1
+Compiling crossbeam-channel v0.5.17
+Compiling tauri v2.13.1
+Compiling wry v0.58.3
+Compiling objc2-core-graphics v0.3.2
+Compiling byteorder v1.5.1
+Compiling tauri-runtime v2.13.1
+Compiling ico v0.6.0
+Compiling objc2-core-video v0.3.2
+Compiling sha2 v0.11.3
+Compiling dirs v7.0.0
+Compiling tauri-runtime-wry v2.14.0
+Compiling getrandom v0.3.4
+Compiling rustversion v1.0.23
+Compiling muda v0.22.3
+Compiling tauri-codegen v2.8.1
+Compiling tao v0.38.1
+Compiling tauri-plugin-fs v2.8.0
+Compiling keyboard-types v0.8.3
+Compiling socket2 v0.6.7
+Compiling mio v1.2.6
+Compiling serialize-to-javascript-impl v0.1.2
+Compiling rustc_version v0.4.1
+Compiling pin-project-lite v0.2.19
+Compiling tauri-macros v2.8.1
+Compiling tokio v1.55.1
+Compiling embed-resource v3.0.12
+Compiling serialize-to-javascript v0.1.2
+Compiling window-vibrancy v0.8.1
+Compiling serde_repr v0.1.21
+Compiling embed_plist v1.2.2
+Compiling mime v0.3.18
+Compiling http-range v0.1.8
+Compiling encoding_rs v0.8.44
+Compiling tauri-winres v0.3.7
+Compiling tauri-plugin-shell v2.6.0
+Compiling tauri-plugin-dialog v2.9.0
+Compiling cargo_toml v1.0.1
+Compiling static_vcruntime v3.0.0
+Compiling rfd v0.18.0
+Compiling multiversion_no_op v1.0.0
+Compiling simdutf8 v0.1.5
+Compiling shared_child v1.1.2
+Compiling os_pipe v1.2.4
+Compiling open v5.4.5
+Compiling tauri-build v2.8.1
+Compiling ghostdaw-ai v1.1.0 (/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri)
+Finished `release` profile [optimized] target(s) in 1m 52s
+Built application at: /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/target/release/ghostdaw-ai
+Bundling GhostDAW.app (/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/target/release/bundle/macos/GhostDAW.app)
+Bundling GhostDAW_1.1.0_aarch64.dmg (/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/target/release/bundle/dmg/GhostDAW_1.1.0_aarch64.dmg)
+Running bundle_dmg.sh
+Cleaning /private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/target/release/bundle/macos/GhostDAW.app
+Finished 1 bundle at:
+/private/var/folders/zf/zwrqxnb95fqdkkcgc0j5l5sc0000gn/T/googleaistudio-appmaker-AIDq8K/src-tauri/target/release/bundle/dmg/GhostDAW_1.1.0_aarch64.dmg (72.77 MiB)
+Compiled native Tauri executable: GhostDAW_1.1.0_aarch64.dmg (74521 KB)

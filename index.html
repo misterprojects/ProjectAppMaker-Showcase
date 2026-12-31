@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProjectAppmaker</title>
+    <meta name="description" content="Cross-platform, self-contained ZIP-to-Desktop app builder that converts exported Project archives into portable .exe, .dmg, and .AppImage packages." />
+    <meta property="og:title" content="ProjectAppmaker" />
+    <meta property="og:description" content="Cross-platform, self-contained ZIP-to-Desktop app builder that converts exported Project archives into portable .exe, .dmg, and .AppImage packages." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        const raw = localStorage.getItem('appmaker:appearance:v1');
+        const cfg = raw ? JSON.parse(raw) : {};
+        const mode = cfg.colorMode || 'light';
+        const isDark = mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (isDark) document.documentElement.classList.add('dark');
+        document.documentElement.dataset.accent = cfg.accentTheme || 'cobalt';
+        document.documentElement.dataset.density = cfg.density || 'comfortable';
+        document.documentElement.dataset.radius = cfg.radius || 'rounded';
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
